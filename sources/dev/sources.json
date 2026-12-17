@@ -1,4 +1,26 @@
 {
+  "3.15.0-253.0.dev": {
+    "aarch64-linux": {
+      "version": "3.15.0-253.0.dev",
+      "url": "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-253.0.dev/sdk/dartsdk-linux-arm64-release.zip",
+      "sha256": "ca4fa3cb8834343fefe29119e7e19fb7346897eccabc66d7214b8f83d3051f01"
+    },
+    "x86_64-linux": {
+      "version": "3.15.0-253.0.dev",
+      "url": "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-253.0.dev/sdk/dartsdk-linux-x64-release.zip",
+      "sha256": "6b897a90566f2a231b6f9edf9af7d88f92e8f9fd0517c51172f3e87cf3a07a26"
+    },
+    "aarch64-darwin": {
+      "version": "3.15.0-253.0.dev",
+      "url": "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-253.0.dev/sdk/dartsdk-macos-arm64-release.zip",
+      "sha256": "ca6110f729f4e240e01cfd31752738a258fb6099355a5d56322744aa89ab1845"
+    },
+    "x86_64-darwin": {
+      "version": "3.15.0-253.0.dev",
+      "url": "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-253.0.dev/sdk/dartsdk-macos-x64-release.zip",
+      "sha256": "63c2fc853e5f94ffebbfcccf5c4bc54893f6ed2aff583b09b2841eae380fdfae"
+    }
+  },
   "3.15.0-210.0.dev": {
     "aarch64-linux": {
       "version": "3.15.0-210.0.dev",
